@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Leis de Newton</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+    <header>
+        <h1>Leis de Newton</h1>
+        <p>Entenda os princípios fundamentais da Física</p>
+        <button class="btn-modo" onclick="toggleModo()">
+    🌙 Modo escuro
+</button>
+
+    </header>
+
+    <main>
+        <section>
+            <h2>O que são as Leis de Newton?</h2>
+            <p>
+                As Leis de Newton são três leis fundamentais que explicam o movimento
+                dos corpos e a relação entre força, massa e aceleração.
+            </p>
+        </section>
+
+ <section>
+    <section class="card reveal">
+    <h2>Primeira Lei de Newton – Lei da Inércia</h2>
+
+    <img src="img/primeira lei de newton.PNG" alt="Lei da Inércia">
+
+    <button class="btn" onclick="toggleTexto('lei1', this)">
+        Ver explicação
+    </button>
+
+    <p id="lei1" class="texto-oculto">
+        Um corpo parado tende a ficar parado, e um corpo em movimento
+        tende a continuar em movimento, a menos que uma força externa aja sobre ele.
+        Isso explica, por exemplo, o movimento do corpo ao ônibus frear.
+    </p>
+ </section>
+
+ <section class="card reveal">
+    <h2>Segunda Lei de Newton – Princípio Fundamental da Dinâmica</h2>
+
+    <img src="img/Segunda Lei de Newton.jpg" alt="Segunda Lei de Newton - Carrinho de supermercado">
+
+    <button class="btn" onclick="toggleTexto('lei2', this)">
+        Ver explicação
+    </button>
+
+    <p id="lei2" class="texto-oculto">
+        “A força resultante é igual à massa vezes a aceleração.”<br>
+        <strong>Fórmula:</strong> F = m · a <br><br>
+
+        Isso significa que quanto maior a força aplicada, maior será a aceleração.
+        E quanto maior a massa do objeto, mais força é necessária para movê-lo.
+        <br><br>
+        <strong>Exemplo:</strong> É muito mais fácil empurrar um carrinho de supermercado
+        vazio do que um cheio. Mesmo empurrando com a mesma força,
+        o carrinho mais pesado acelera menos porque tem mais massa.
+    </p>
+</section>
+
+    <section class="card reveal">
+    <h2>Terceira Lei de Newton – Ação e Reação</h2>
+
+    <img src="img/Terceira Lei de Newton.webp" alt="Terceira Lei de Newton - Ação e reação">
+
+    <button class="btn" onclick="toggleTexto('lei3', this)">
+        Ver explicação
+    </button>
+
+    <p id="lei3" class="texto-oculto">
+        “Para toda ação existe uma reação de mesma intensidade
+        e em sentido contrário.”<br><br>
+
+        Isso significa que sempre que você faz força em algo,
+        esse algo faz força de volta em você.
+        <br><br>
+        <strong>Exemplo:</strong> Quando você pula, você empurra o chão para baixo.
+        O chão te empurra para cima com a mesma força — e por isso você sobe.
+    </p>
+
+    <section class="card reveal">
+    <h2>Vídeos Informativos sobre as Leis de Newton</h2>
+
+    <div class="video">
+        <iframe 
+            src="https://www.youtube.com/embed/W9fnE9NdFzo"
+            title="Leis de Newton"
+            frameborder="0"
+            allowfullscreen>
+        </iframe>
+    </div>
+</section>
+
+
+<section class="card reveal">
+    <h2>Imagens Informativas</h2>
+
+    <img src="img/lei-de-newton-diagrama.jpg" alt="Diagrama das Leis de Newton">
+
+    <p>
+        As imagens ajudam a entender melhor como as forças,
+        a massa e o movimento funcionam no dia a dia.
+    </p>
+</section>
+
+<section class="card reveal">
+    <h2>Exemplos Visuais</h2>
+
+    <div class="galeria">
+        <img src="img/lei-de-newton-diagrama.jpg">
+        <img src="img/Segunda lei de Newton esquema”.webp">
+        <img src="img/Terceira lei de Newton esquema.png">
+    </div>
+</section>
+
+
+ </main>
+
+   <footer>
+    <p>Projeto Pessoal – Leis de Newton</p>
+    <p>Feito por mim 💙</p>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
